@@ -1,0 +1,9 @@
+numpy==2.3.5
+pandas==3.0.1
+reportlab==4.4.9
+tableauhyperapi==0.0.26963
+
+pypdf
+pypdfium2
+python-docx
+Pillow
